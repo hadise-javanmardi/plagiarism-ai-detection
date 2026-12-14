@@ -1,0 +1,33 @@
+
+[
+  {
+    "id": 1,
+    "title": "متن اول",
+    "text": "هوش مصنوعی در سال‌های اخیر پیشرفت زیادی داشته است. این فناوری در آموزش و پزشکی کاربرد دارد."
+  },
+  {
+    "id": 2,
+    "title": "متن دوم",
+    "text": "در سال‌های اخیر هوش مصنوعی پیشرفت کرده است. از این فناوری در پزشکی و آموزش استفاده می‌شود."
+  },
+  {
+    "id": 3,
+    "title": "متن سوم",
+    "text": "آلودگی هوا یکی از مشکلات مهم شهرهای بزرگ است و می‌تواند بر سلامت انسان تأثیر بگذارد."
+  },
+  {
+    "id": 4,
+    "title": "English Document 1",
+    "text": "Artificial intelligence helps computers identify patterns in data. It is widely used in natural language processing, education, and information analysis."
+  },
+  {
+    "id": 5,
+    "title": "English Document 2",
+    "text": "Machine learning algorithms learn from training examples and use discovered patterns to make predictions about previously unseen information."
+  },
+  {
+    "id": 6,
+    "title": "English Document 3",
+    "text": "Plagiarism detection systems compare documents to identify similar passages. These tools support academic integrity but do not replace human judgment."
+  }
+]
